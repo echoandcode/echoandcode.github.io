@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luxe Glow Salon & Spa — Advanced Demo by Echo and Code</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+:root{--bg:#fdf7fb;--ink:#2b1230;--pink:#d63384;--violet:#7c3aed;--muted:#7a6a80;--card:#fff}
+body{background:var(--bg);color:var(--ink);scroll-behavior:smooth}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:rgba(253,247,251,.92);backdrop-filter:blur(10px);border-bottom:1px solid #d6338422}
+.logo{font-weight:800;font-size:20px}.logo span{color:var(--pink)}
+nav a{color:var(--ink);text-decoration:none;margin-left:16px;font-size:14px}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--pink),var(--violet));color:#fff;padding:13px 26px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px #d6338455}
+.hero{padding:72px 20px;text-align:center;background:radial-gradient(circle at 50% 0%,#d6338433,transparent 55%),linear-gradient(160deg,#ffe4f1,#f3e8ff)}
+.hero h1{font-size:clamp(34px,8vw,58px);line-height:1.05;animation:up .8s ease}
+.hero h1 span{background:linear-gradient(90deg,var(--pink),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);margin:16px auto 24px;max-width:560px;animation:up 1s ease}
+.badge{display:inline-block;border:1px solid var(--pink);color:var(--pink);padding:6px 14px;border-radius:999px;font-size:13px;margin-bottom:16px;background:#fff}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+section{padding:52px 20px;max-width:1080px;margin:auto}
+h2{font-size:30px;margin-bottom:8px}h2 span{color:var(--pink)}
+.sub{color:var(--muted);margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid #d6338418;border-radius:20px;padding:22px;transition:.3s;box-shadow:0 6px 20px #7c3aed11}
+.card:hover{transform:translateY(-5px);border-color:var(--pink)}
+.card .icon{font-size:38px}.card h3{margin:12px 0 6px}.price{color:var(--pink);font-weight:800;font-size:20px}
+.card p{color:var(--muted);font-size:14px;margin-top:6px}
+.gal{height:150px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:54px}
+.g1{background:linear-gradient(135deg,#f9a8d4,#db2777)}.g2{background:linear-gradient(135deg,#c4b5fd,#7c3aed)}
+.g3{background:linear-gradient(135deg,#fda4af,#e11d48)}.g4{background:linear-gradient(135deg,#fde68a,#d97706)}
+form{background:#fff;border:1px solid #d6338418;border-radius:22px;padding:26px;display:grid;gap:14px;box-shadow:0 10px 30px #7c3aed14}
+input,select,textarea{width:100%;padding:14px;border-radius:12px;border:1px solid #e5d5ea;background:#fdf7fb;color:var(--ink);font-size:15px}
+label{font-size:14px;color:var(--muted)}
+.ok{display:none;background:#dcfce7;border:1px solid #22c55e;padding:16px;border-radius:14px}
+.err{color:#dc2626;font-size:13px;display:none}
+details{background:#fff;border:1px solid #d6338418;border-radius:14px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}details p{color:var(--muted);margin-top:10px}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:27px;text-decoration:none;box-shadow:0 10px 24px #0004;z-index:60}
+footer{text-align:center;padding:34px 20px;color:var(--muted);border-top:1px solid #d6338418;font-size:14px}
+.sample{color:var(--pink);font-weight:700;letter-spacing:1px}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.on{opacity:1;transform:none}
+</style></head><body>
+<nav><div class="logo">Luxe <span>Glow</span></div><div><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#book">Book</a></div></nav>
+<header class="hero"><div class="badge">✨ Premium Salon &amp; Spa</div>
+<h1>Luxe Glow <span>Salon &amp; Spa</span></h1>
+<p>Bridal makeup, hair, skin &amp; spa — ghar baithe slot book karo, bina wait kiye glow karo.</p>
+<a class="btn" href="#book">Book Appointment</a> <a class="btn" href="#services" style="background:#fff;color:var(--pink);border:1px solid var(--pink)">View Services</a></header>
+
+<section id="services" class="reveal"><h2>Our <span>Services</span></h2><p class="sub">Sample prices* — final prices salon owner confirm karega.</p>
+<div class="grid">
+<div class="card"><div class="icon">👰</div><h3>Bridal Makeup</h3><div class="price">₹11,000*</div><p>HD/airbrush, hairstyle + draping included.</p></div>
+<div class="card"><div class="icon">💄</div><h3>Party Makeup</h3><div class="price">₹2,500*</div><p>Engagement, reception &amp; party looks.</p></div>
+<div class="card"><div class="icon">✨</div><h3>Facial &amp; Cleanup</h3><div class="price">₹999*</div><p>Hydra glow, anti-tan &amp; brightening facial.</p></div>
+<div class="card"><div class="icon">💇‍♀️</div><h3>Hair Spa &amp; Cut</h3><div class="price">₹799*</div><p>Keratin spa, smoothening &amp; stylish cuts.</p></div>
+<div class="card"><div class="icon">🌿</div><h3>Full Waxing</h3><div class="price">₹1,499*</div><p>Rica wax, painless &amp; skin friendly.</p></div>
+<div class="card"><div class="icon">💅</div><h3>Mani-Pedi</h3><div class="price">₹899*</div><p>Spa manicure pedicure with massage.</p></div>
+</div></section>
+
+<section id="gallery" class="reveal"><h2>Gallery</h2><p class="sub">Sample gallery — real salon photos yaha aayengi.</p>
+<div class="grid"><div class="gal g1">💄</div><div class="gal g2">💇‍♀️</div><div class="gal g3">👰</div><div class="gal g4">✨</div></div></section>
+
+<section class="reveal"><h2>Customer <span>Reviews</span></h2><p class="sub">Sample testimonials — demo ke liye, real reviews nahi.</p>
+<div class="grid">
+<div class="card"><p>⭐⭐⭐⭐⭐</p><p>"Bridal makeup itna sundar tha, sabne pucha kaha se karaya!"</p><p><b>— Sample Customer</b></p></div>
+<div class="card"><p>⭐⭐⭐⭐⭐</p><p>"Online slot book kiya, bina wait kiye kaam ho gaya."</p><p><b>— Sample Customer</b></p></div>
+<div class="card"><p>⭐⭐⭐⭐⭐</p><p>"Hair spa ke baad baal bilkul soft ho gaye."</p><p><b>— Sample Customer</b></p></div>
+</div></section>
+
+<section id="book" class="reveal"><h2>Book <span>Appointment</span></h2><p class="sub">Slot choose karo, salon confirm karega.</p>
+<form id="f" novalidate>
+<div><label>Your Name *</label><input id="name" placeholder="e.g. Priya Sharma"></div>
+<div><label>Phone (10 digit) *</label><input id="phone" inputmode="numeric" placeholder="98XXXXXXXX"></div>
+<div><label>Service *</label><select id="item"><option value="">Choose service</option><option>Bridal Makeup</option><option>Party Makeup</option><option>Facial</option><option>Hair Spa / Cut</option><option>Waxing</option><option>Mani-Pedi</option></select></div>
+<div><label>Date *</label><input id="date" type="date"></div>
+<div><label>Preferred Time *</label><select id="time"><option value="">Choose time</option><option>10 AM</option><option>12 PM</option><option>2 PM</option><option>4 PM</option><option>6 PM</option></select></div>
+<div><label>Note</label><textarea id="note" rows="2" placeholder="Home service / salon visit..."></textarea></div>
+<p class="err" id="err"></p><div class="ok" id="ok">✅ Appointment request mil gayi! Salon jald hi call karke slot confirm karega. (Demo success message)</div>
+<button class="btn" type="submit">Book Now</button></form></section>
+
+<section class="reveal"><h2>FAQ</h2><p class="sub">Common sawal</p>
+<details><summary>Home service available hai?</summary><p>Ha, bridal aur party makeup ke liye home service milti hai.</p></details>
+<details><summary>Bridal booking kitne din pehle kare?</summary><p>Wedding season me 15-30 din pehle booking best rehti hai.</p></details>
+<details><summary>Advance payment lagta hai?</summary><p>Bridal package me chhota advance, baki service ke baad.</p></details>
+</section>
+
+<a class="wa" href="#" onclick="alert('Demo: yaha salon ka WhatsApp number lagega');return false" title="WhatsApp">💬</a>
+<footer><span class="sample">ECHO AND CODE • SAMPLE DEMO • NOT FOR REUSE</span><br>Advanced demo website by Echo and Code (@echoandcode on Fiverr) • Starter ₹499 / $5-$15<br>*Sample prices</footer>
+<script>
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+const n=id=>document.getElementById(id).value.trim();
+const err=document.getElementById('err'),ok=document.getElementById('ok');
+let m='';if(n('name').length<3)m='Naam sahi likho.';else if(!/^[6-9]\d{9}$/.test(n('phone')))m='10 digit sahi phone number dalo.';
+else if(!n('item'))m='Service choose karo.';else if(!n('date'))m='Date choose karo.';else if(!n('time'))m='Time choose karo.';
+if(m){err.textContent='⚠️ '+m;err.style.display='block';ok.style.display='none';}
+else{err.style.display='none';ok.style.display='block';ok.scrollIntoView({behavior:'smooth'});}});
+const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add('on')));
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
