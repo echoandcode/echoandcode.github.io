@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Golden Crust Bakery — Advanced Demo by Echo and Code</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+:root{--bg:#1a120b;--card:#2a1d12;--gold:#e8b34b;--cream:#fff6e8;--muted:#cbb79a}
+body{background:var(--bg);color:var(--cream);scroll-behavior:smooth}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:rgba(26,18,11,.92);backdrop-filter:blur(10px);border-bottom:1px solid #ffffff22}
+.logo{font-weight:800;font-size:20px}.logo span{color:var(--gold)}
+nav a{color:var(--cream);text-decoration:none;margin-left:16px;font-size:14px}
+.btn{display:inline-block;background:var(--gold);color:#1a120b;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px #e8b34b55}
+.hero{padding:70px 20px;text-align:center;background:radial-gradient(circle at 50% 0%,#e8b34b44,transparent 55%),linear-gradient(160deg,#3a2410,#1a120b)}
+.hero h1{font-size:clamp(34px,8vw,58px);line-height:1.05;animation:up .8s ease}
+.hero p{color:var(--muted);margin:16px auto 24px;max-width:560px;animation:up 1s ease}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:6px 14px;border-radius:999px;font-size:13px;margin-bottom:16px}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+section{padding:52px 20px;max-width:1080px;margin:auto}
+h2{font-size:30px;margin-bottom:8px}h2 span{color:var(--gold)}
+.sub{color:var(--muted);margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid #ffffff18;border-radius:20px;padding:22px;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:var(--gold)}
+.card .icon{font-size:38px}.card h3{margin:12px 0 6px}.price{color:var(--gold);font-weight:800;font-size:20px}
+.card p{color:var(--muted);font-size:14px;margin-top:6px}
+.gal{height:150px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:54px}
+.g1{background:linear-gradient(135deg,#e8b34b,#b45309)}.g2{background:linear-gradient(135deg,#f472b6,#9d174d)}
+.g3{background:linear-gradient(135deg,#a78bfa,#5b21b6)}.g4{background:linear-gradient(135deg,#34d399,#065f46)}
+form{background:var(--card);border:1px solid #ffffff18;border-radius:22px;padding:26px;display:grid;gap:14px}
+input,select,textarea{width:100%;padding:14px;border-radius:12px;border:1px solid #ffffff2a;background:#1a120b;color:var(--cream);font-size:15px}
+label{font-size:14px;color:var(--muted)}
+.ok{display:none;background:#14532d;border:1px solid #22c55e;padding:16px;border-radius:14px}
+.err{color:#fca5a5;font-size:13px;display:none}
+details{background:var(--card);border:1px solid #ffffff18;border-radius:14px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}details p{color:var(--muted);margin-top:10px}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:27px;text-decoration:none;box-shadow:0 10px 24px #0008;z-index:60}
+footer{text-align:center;padding:34px 20px;color:var(--muted);border-top:1px solid #ffffff18;font-size:14px}
+.sample{color:var(--gold);font-weight:700;letter-spacing:1px}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.on{opacity:1;transform:none}
+</style></head><body>
+<nav><div class="logo">Golden <span>Crust</span></div><div><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#order">Order</a></div></nav>
+<header class="hero"><div class="badge">★ Fresh Every Morning</div>
+<h1>Golden Crust Bakery &amp; Café</h1>
+<p>Custom cakes, fresh breads, pastries and coffee — order online in 1 minute, pickup or home delivery.</p>
+<a class="btn" href="#order">Order Now</a> <a class="btn" href="#menu" style="background:transparent;color:var(--gold);border:1px solid var(--gold)">View Menu</a></header>
+
+<section id="menu" class="reveal"><h2>Our <span>Menu</span></h2><p class="sub">Sample prices* — final prices shop owner confirm karega.</p>
+<div class="grid">
+<div class="card"><div class="icon">🎂</div><h3>Custom Cake 1kg</h3><div class="price">₹699*</div><p>Any flavour, photo cake &amp; theme design available.</p></div>
+<div class="card"><div class="icon">🧁</div><h3>Cupcakes (6 pc)</h3><div class="price">₹299*</div><p>Chocolate, vanilla, red velvet mix box.</p></div>
+<div class="card"><div class="icon">🍞</div><h3>Fresh Bread</h3><div class="price">₹60*</div><p>Whole wheat, multigrain &amp; milk bread daily.</p></div>
+<div class="card"><div class="icon">🥐</div><h3>Croissant</h3><div class="price">₹120*</div><p>Butter, chocolate &amp; almond filling.</p></div>
+<div class="card"><div class="icon">🍪</div><h3>Cookies 250g</h3><div class="price">₹199*</div><p>Choco-chip, oats &amp; butter cookies.</p></div>
+<div class="card"><div class="icon">☕</div><h3>Cold Coffee</h3><div class="price">₹149*</div><p>Café style blended cold coffee.</p></div>
+</div></section>
+
+<section id="gallery" class="reveal"><h2>Gallery</h2><p class="sub">Sample gallery — real shop photos yaha aayengi.</p>
+<div class="grid"><div class="gal g1">🎂</div><div class="gal g2">🧁</div><div class="gal g3">🍩</div><div class="gal g4">🥐</div></div></section>
+
+<section class="reveal"><h2>Customer <span>Reviews</span></h2><p class="sub">Sample testimonials — demo ke liye, real reviews nahi.</p>
+<div class="grid">
+<div class="card"><p>⭐⭐⭐⭐⭐</p><p>"Birthday cake bilkul photo jaisa bana, taste bhi best!"</p><p><b>— Sample Customer</b></p></div>
+<div class="card"><p>⭐⭐⭐⭐⭐</p><p>"Subah ki fresh bread ke liye roz yahi aata hu."</p><p><b>— Sample Customer</b></p></div>
+<div class="card"><p>⭐⭐⭐⭐⭐</p><p>"Online order 1 minute me ho gaya, delivery time pe."</p><p><b>— Sample Customer</b></p></div>
+</div></section>
+
+<section id="order" class="reveal"><h2>Order / <span>Booking</span></h2><p class="sub">Form bharo, shop ko seedha order milega.</p>
+<form id="f" novalidate>
+<div><label>Your Name *</label><input id="name" placeholder="e.g. Rahul Sharma"></div>
+<div><label>Phone (10 digit) *</label><input id="phone" inputmode="numeric" placeholder="98XXXXXXXX"></div>
+<div><label>Item *</label><select id="item"><option value="">Choose item</option><option>Custom Cake</option><option>Cupcakes</option><option>Bread / Bakery</option><option>Café Order</option></select></div>
+<div><label>Date *</label><input id="date" type="date"></div>
+<div><label>Note</label><textarea id="note" rows="2" placeholder="Flavour, design, address..."></textarea></div>
+<p class="err" id="err"></p><div class="ok" id="ok">✅ Order received! Shop jald hi call karke confirm karegi. (Demo success message)</div>
+<button class="btn" type="submit">Place Order</button></form></section>
+
+<section class="reveal"><h2>FAQ</h2><p class="sub">Common sawal</p>
+<details><summary>Custom cake kitne din pehle order kare?</summary><p>Normal cake same day, theme/photo cake 1 din pehle best rehta hai.</p></details>
+<details><summary>Home delivery hai?</summary><p>Ha, nearby area me delivery available hai. Charges distance par depend karte hain.</p></details>
+<details><summary>Payment kaise kare?</summary><p>UPI, cash on pickup, ya advance online — shop confirm karegi.</p></details>
+</section>
+
+<a class="wa" href="#" onclick="alert('Demo: yaha shop ka WhatsApp number lagega');return false" title="WhatsApp">💬</a>
+<footer><span class="sample">ECHO AND CODE • SAMPLE DEMO • NOT FOR REUSE</span><br>Advanced demo website by Echo and Code (@echoandcode on Fiverr) • Starter ₹499 / $5-$15<br>*Sample prices</footer>
+<script>
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+const n=name=>document.getElementById(name).value.trim();
+const err=document.getElementById('err'),ok=document.getElementById('ok');
+let m='';if(n('name').length<3)m='Naam sahi likho.';else if(!/^[6-9]\d{9}$/.test(n('phone')))m='10 digit sahi phone number dalo.';
+else if(!n('item'))m='Item choose karo.';else if(!n('date'))m='Date choose karo.';
+if(m){err.textContent='⚠️ '+m;err.style.display='block';ok.style.display='none';}
+else{err.style.display='none';ok.style.display='block';ok.scrollIntoView({behavior:'smooth'});}});
+const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add('on')));
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
